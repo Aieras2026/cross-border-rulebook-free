@@ -1,0 +1,480 @@
+{
+  "generatedAt": "2026-12-28T03:17:16.385Z",
+  "snapshotAt": "2026-12-28T03:11:28.211Z",
+  "rulesVersion": "1.1.0",
+  "moduleCount": 24,
+  "sourceCount": 49,
+  "okCount": 46,
+  "unverifiableCount": 3,
+  "changedCount": 2,
+  "modules": [
+    {
+      "id": "person-name",
+      "title": "Person name order and field split",
+      "sources": [
+        {
+          "label": "ISO/IEC 10646 (Unicode Standard)",
+          "url": "https://www.unicode.org/standard/standard.html",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:22.331Z"
+        }
+      ]
+    },
+    {
+      "id": "address",
+      "title": "Address hierarchy and administrative codes",
+      "sources": [
+        {
+          "label": "GB 32100-2015 (normative reference to GB/T 2260)",
+          "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24691C25985C1073D3A7C85629378AC0",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:24.571Z"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "title": "Mobile number and E.164 normalization",
+      "sources": [
+        {
+          "label": "ITU-T E.164 Recommendation",
+          "url": "https://www.itu.int/rec/T-REC-E.164/en",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:25.188Z"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "title": "Ambiguous date formats and ISO 8601",
+      "sources": [
+        {
+          "label": "ISO 8601-1:2019 (ISO/TC 154)",
+          "url": "https://iso.org/standard/70907.html",
+          "ok": false,
+          "checkedAt": "2026-12-28T03:09:26.370Z"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Currency, minor units and sign placement",
+      "sources": [
+        {
+          "label": "ISO 4217 Currency codes (SIX / ISO)",
+          "url": "https://www.iso.org/iso-4217-currency-codes.html",
+          "ok": false,
+          "checkedAt": "2026-12-28T03:09:28.329Z"
+        }
+      ]
+    },
+    {
+      "id": "encoding",
+      "title": "Character encoding and CSV dialect",
+      "sources": [
+        {
+          "label": "IETF RFC 4180: Common Format and MIME Type for CSV Files",
+          "url": "https://datatracker.ietf.org/doc/rfc4180/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:29.083Z"
+        }
+      ]
+    },
+    {
+      "id": "identifier",
+      "title": "Entity identifier checksum vs overseas tax IDs",
+      "sources": [
+        {
+          "label": "GB 32100-2015: Coding rule of the unified social credit identifier (SAMR)",
+          "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24691C25985C1073D3A7C85629378AC0",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:24.571Z"
+        },
+        {
+          "label": "National Organization Unified Social Credit Identifier Data Service Center",
+          "url": "https://www.cods.org.cn",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:30.172Z"
+        }
+      ]
+    },
+    {
+      "id": "timezone",
+      "title": "Mainland time and daylight saving",
+      "sources": [
+        {
+          "label": "IANA Time Zone Database",
+          "url": "https://www.iana.org/time-zones",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:30.875Z"
+        }
+      ]
+    },
+    {
+      "id": "locale-tag",
+      "title": "BCP 47 language tags and CN locale variants",
+      "sources": [
+        {
+          "label": "IETF RFC 5646: Tags for Identifying Languages (BCP 47)",
+          "url": "https://datatracker.ietf.org/doc/rfc5646/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:31.668Z"
+        },
+        {
+          "label": "IANA Language Subtag Registry",
+          "url": "https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:32.342Z"
+        }
+      ]
+    },
+    {
+      "id": "idn-punycode",
+      "title": "Internationalized domain names and punycode labels",
+      "sources": [
+        {
+          "label": "IETF RFC 3492: Punycode (IDNA)",
+          "url": "https://datatracker.ietf.org/doc/rfc3492/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:32.871Z"
+        },
+        {
+          "label": "Unicode Technical Standard #46: IDNA Compatibility Processing",
+          "url": "https://www.unicode.org/reports/tr46/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:33.292Z"
+        },
+        {
+          "label": "IANA IDN Tables (per-script and per-TLD rules)",
+          "url": "https://www.iana.org/domains/idn-tables",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:34.124Z"
+        }
+      ]
+    },
+    {
+      "id": "unicode-normalization",
+      "title": "Unicode normalization and full-width form folding",
+      "sources": [
+        {
+          "label": "Unicode Standard Annex #15: Unicode Normalization Forms",
+          "url": "https://www.unicode.org/reports/tr15/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:34.724Z"
+        },
+        {
+          "label": "IETF RFC 3629: UTF-8, a transformation format of ISO 10646",
+          "url": "https://datatracker.ietf.org/doc/rfc3629/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:35.108Z"
+        }
+      ]
+    },
+    {
+      "id": "postal-code",
+      "title": "Postal code structure and country-specific separators",
+      "sources": [
+        {
+          "label": "China Post: Announcement on Hebei Xiongan New Area Postal Codes (6-digit ranges)",
+          "url": "https://www.chinapost.com.cn/cn/report/2312/3908-1.html",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:35.560Z"
+        },
+        {
+          "label": "China Post / MOT: Measures for Supervision of Universal Postal Service (Art. 35-36)",
+          "url": "https://www.chinapost.com.cn/cn/report/1813/134220-1.html",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:35.908Z"
+        },
+        {
+          "label": "Canada Post: Addressing Guidelines - Postal Codes (ANA NAN / FSA / LDU)",
+          "url": "https://www.canadapost-postescanada.ca/cpc/en/support/articles/addressing-guidelines/postal-codes.page",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:36.046Z"
+        },
+        {
+          "label": "Japan Post: Postal Code Search and 2026 Postal Code Book",
+          "url": "https://www.post.japanpost.jp/zipcode/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:39.574Z"
+        }
+      ]
+    },
+    {
+      "id": "email-address",
+      "title": "Email address syntax and SMTPUTF8 boundary",
+      "sources": [
+        {
+          "label": "IETF RFC 5322: Internet Message Format",
+          "url": "https://www.rfc-editor.org/rfc/rfc5322.txt",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:42.173Z"
+        },
+        {
+          "label": "IETF RFC 6531: SMTPUTF8 Extension",
+          "url": "https://www.rfc-editor.org/rfc/rfc6531.txt",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:43.149Z"
+        }
+      ]
+    },
+    {
+      "id": "eori-number",
+      "title": "EORI customs identifier structure (EU / GB / XI)",
+      "sources": [
+        {
+          "label": "European Commission: Economic Operators Registration and Identification (EORI) number — Format of EORI",
+          "url": "https://taxation-customs.ec.europa.eu/customs/customs-procedure-imports-and-exports/customs-operations/economic-operators-registration-and-identification-number-eori_en",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:43.542Z"
+        },
+        {
+          "label": "HMRC / GOV.UK: VAT Registration or EORI number (GB followed by 12 digits)",
+          "url": "https://www.tax.service.gov.uk/information/help?helpcategory=shortform&helpid=EORIVATorEORINumber",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:48.053Z"
+        },
+        {
+          "label": "HMRC Design Patterns: EORI numbers (GB/XI 14 characters; EU 3–17 characters)",
+          "url": "https://design.tax.service.gov.uk/hmrc-design-patterns/eori-numbers/",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:49.302Z"
+        }
+      ]
+    },
+    {
+      "id": "bic-swift",
+      "title": "BIC / SWIFT business identifier code structure",
+      "sources": [
+        {
+          "label": "Swift: Business Identifier Code (BIC) — ISO 9362 registration authority",
+          "url": "https://www.swift.com/standards/data-standards/bic",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:50.502Z"
+        },
+        {
+          "label": "Swift: International Bank Account Number (IBAN) — ISO 13616 registration authority",
+          "url": "https://www.swift.com/standards/data-standards/iban",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:51.301Z"
+        }
+      ]
+    },
+    {
+      "id": "iban",
+      "title": "IBAN structure and MOD 97-10 check digits",
+      "sources": [
+        {
+          "label": "Swift: International Bank Account Number (IBAN) — ISO 13616 registration authority",
+          "url": "https://www.swift.com/standards/data-standards/iban",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:51.301Z"
+        },
+        {
+          "label": "Swift: IBAN Registry (Release 103, Sep 2026; ISO 13616-1 & ISO/IEC 7064 MOD 97-10)",
+          "url": "https://swift.com/swift-resource/9606/download",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:51.853Z"
+        }
+      ]
+    },
+    {
+      "id": "ein",
+      "title": "US Employer Identification Number (EIN) structure",
+      "sources": [
+        {
+          "label": "US IRS: About Form SS-4, Application for Employer Identification Number (EIN)",
+          "url": "https://www.irs.gov/forms-pubs/about-form-ss-4",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:53.721Z"
+        },
+        {
+          "label": "US IRS: Publication 1635, Understanding Your EIN",
+          "url": "https://www.irs.gov/pub/irs-pdf/p1635.pdf",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:54.973Z"
+        }
+      ]
+    },
+    {
+      "id": "abn",
+      "title": "Australian Business Number (ABN) structure and mod-89 check digits",
+      "sources": [
+        {
+          "label": "ABN Lookup (Australian Business Register): Format of the ABN (mod-89 weights and worked example)",
+          "url": "https://abr.business.gov.au/Help/AbnFormat",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:56.967Z"
+        },
+        {
+          "label": "business.gov.au: Register for an Australian Business Number (11-digit identifier and use)",
+          "url": "https://business.gov.au/registrations/register-for-an-australian-business-number-abn",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:58.037Z"
+        }
+      ]
+    },
+    {
+      "id": "gstin",
+      "title": "Indian GSTIN structure and mod-36 checksum character",
+      "sources": [
+        {
+          "label": "CBIC (India): CGST Rules — Rule 10, Issue of registration certificate (GSTIN character structure)",
+          "url": "https://cbic-gst.gov.in/gst-registration-rules.html",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:09:59.637Z"
+        },
+        {
+          "label": "CBIC (India): CGST Rules — Tax Invoice, Credit and Debit Notes (GSTIN required on tax invoice)",
+          "url": "https://cbic-gst.gov.in/hindi/gst-invoice-rules.html",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:01.090Z"
+        },
+        {
+          "label": "GST Council (India): Registration under GST Law official flyer (15-digit GSTIN and checksum)",
+          "url": "https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:01.975Z"
+        }
+      ]
+    },
+    {
+      "id": "cnpj",
+      "title": "Brazilian CNPJ alphanumeric format and dual mod-11 check digits",
+      "sources": [
+        {
+          "label": "Receita Federal (Brazil): CNPJ Alfanumérico official programme page",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:03.463Z"
+        },
+        {
+          "label": "Receita Federal (Brazil): Perguntas e Respostas — CNPJ Alfanumérico (official Q&A)",
+          "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/cnpj/cnpj-alfanumerico.pdf/@@download/file",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:05.779Z"
+        },
+        {
+          "label": "SERPRO (Brazil): Cálculo dos dígitos verificadores de CNPJ alfanumérico (ASCII-48, mod 11, worked example)",
+          "url": "https://www.serpro.gov.br/menu/noticias/videos/calculodvcnpjalfanaumerico.pdf/@@download/file/CalculoDVCNPJAlfanaumerico.pdf",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:11.652Z"
+        }
+      ]
+    },
+    {
+      "id": "corporate-number",
+      "title": "Japanese Corporate Number and Qualified Invoice T-number check digit",
+      "sources": [
+        {
+          "label": "NTA (Japan): About Corporate Numbers (13-digit structure, open use, official example 7000012050002, ISO/IEC 15459-2 TAJ)",
+          "url": "https://www.houjin-bangou.nta.go.jp/en/setsumei",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:17.192Z"
+        },
+        {
+          "label": "Ministry of Finance (Japan): Ordinance No. 70 of 2014 on Designation of Corporate Numbers, Article 2 (check digit formula symbols Pn and Qn)",
+          "url": "https://www.houjin-bangou.nta.go.jp/pc/setsumei/images/bangouhou_syorei.pdf",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:18.790Z"
+        },
+        {
+          "label": "NTA (Japan): Qualified Invoice and Qualified Invoice Issuer Registration (T + Corporate Number registration identifier)",
+          "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/20180606/index.htm",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:19.069Z"
+        }
+      ]
+    },
+    {
+      "id": "swiss-uid",
+      "title": "Swiss UID and VAT number (CHE + mod-11 check digit)",
+      "sources": [
+        {
+          "label": "Swiss Federal Statistical Office (BFS): Unique Enterprise Identification Number (UID) — CHE + 9 digits structure",
+          "url": "https://www.bfs.admin.ch/en/enterprise-identification",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:19.614Z"
+        },
+        {
+          "label": "Swiss FSO UID Register: official active UID and VAT record (CHE-115.115.753 MWST)",
+          "url": "https://www.uid.admin.ch/Detail.aspx?uid_id=CHE-115.115.753",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:23.675Z"
+        },
+        {
+          "label": "Swiss Federal Tax Administration (ESTV): Register for Value Added Tax (UID linkage)",
+          "url": "https://www.estv.admin.ch/en/register-for-vat",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:28.199Z"
+        }
+      ]
+    },
+    {
+      "id": "uscc",
+      "title": "China Unified Social Credit Code (GB 32100-2015 mod-31)",
+      "sources": [
+        {
+          "label": "CODS (National Organization Unified Social Credit Code Data Service Center): official GB 32100-2015 standard PDF (clause 4, Table 4 weights, Appendix A character set, Appendix B worked example)",
+          "url": "https://www.cods.org.cn/cods/2020-10/29/12575hi/2026052817531155415.pdf",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:31.689Z"
+        },
+        {
+          "label": "SAMR National Standard Revision Project 20260042-Q-469: GB 32100-2015 department and institution-category table changes",
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=44294722365CED5AE06397BE0A0A5C5A",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:32.661Z"
+        },
+        {
+          "label": "State Council Gazette (Guofa [2015] No. 33): Unified Social Credit Code scheme and five-segment structure",
+          "url": "https://www.gov.cn/gongbao/content/2015/content_2883225.htm",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:32.958Z"
+        }
+      ]
+    },
+    {
+      "id": "lei",
+      "title": "LEI (ISO 17442) structure and MOD 97-10 check digits",
+      "sources": [
+        {
+          "label": "GLEIF: Introducing the Legal Entity Identifier (ISO 17442 principles and official example 506700GE1G29325QX363)",
+          "url": "https://www.gleif.org/en/about-lei/introducing-the-legal-entity-identifier-lei",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:33.190Z"
+        },
+        {
+          "label": "GLEIF: Data Quality Checks Rule Setting (C000066 Ensure LEI code is ISO 17442 compliant)",
+          "url": "https://www.gleif.org/data-quality-rule-setting",
+          "ok": true,
+          "checkedAt": "2026-12-28T03:10:37.916Z"
+        },
+        {
+          "label": "GLEIF: Common Data File Format Questions & Answers v2.4 (§2.5 valid LEI code, §2.8 check digits under ISO 17442/7064)",
+          "url": "https://www.gleif.org/lei-data/access-and-use-lei-data/2022-02-22_cdf_questions_and_answers_v2.4.pdf",
+          "ok": false,
+          "checkedAt": "2026-12-28T03:10:43.199Z"
+        }
+      ]
+    }
+  ],
+  "unverifiable": [
+    {
+      "label": "ISO 8601-1:2019 (ISO/TC 154)",
+      "url": "https://iso.org/standard/70907.html",
+      "error": "HTTP 403"
+    },
+    {
+      "label": "ISO 4217 Currency codes (SIX / ISO)",
+      "url": "https://www.iso.org/iso-4217-currency-codes.html",
+      "error": "HTTP 403"
+    },
+    {
+      "label": "GLEIF: Common Data File Format Questions & Answers v2.4 (§2.5 valid LEI code, §2.8 check digits under ISO 17442/7064)",
+      "url": "https://www.gleif.org/lei-data/access-and-use-lei-data/2022-02-22_cdf_questions_and_answers_v2.4.pdf",
+      "error": "This operation was aborted"
+    }
+  ],
+  "disclaimer": "Local format-conversion and checksum reference only. All processing runs in your browser or on your own machine with no upload or storage of personal data. Not legal, tax, compliance or identity-verification advice; a passing format check does not prove registration or identity. Verify current standard wording at the linked official sources."
+}
