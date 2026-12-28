@@ -36,4 +36,4 @@ npx -y @aires2026/cross-border-rulebook-free check identifier "<your 18-characte
 
 MIT. The free quick-check page, single-record CLI checks for the designated free modules, and the limited MCP stdio server (list_modules and check_value on free modules only) may be used, modified and redistributed by anyone, including commercial evaluation, under MIT.
 
-Full rulebook (24 modules, batch/CSV, full MCP server): https://aiers.pocketsflow.com/cross-border-data-format-kit
+Full rulebook (24 modules, batch/CSV, full MCP server): https://aiera.pocketsflow.com/cross-border-data-format-kit
