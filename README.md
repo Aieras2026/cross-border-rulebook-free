@@ -3,6 +3,7 @@
 Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio.
 
 [![Cross-Border Master Data Preflight (Free Check) MCP server on mcprush](https://mcprush.com/badge/aiera/cross-border-rulebook-free-check-mcp/card.svg)](https://mcprush.com/to/aiera/cross-border-rulebook-free-check-mcp?ref=badge)
+[![Cross-Border Master Data Preflight (Free Check) MCP server on Glama](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free/badges/score.svg)](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free)
 
 ## Why this exists
 
@@ -33,6 +34,10 @@ Free modules: date, identifier, uscc, lei, eori-number, bic-swift, iban, ein, ab
 npx -y @aires2026/cross-border-rulebook-free rules
 npx -y @aires2026/cross-border-rulebook-free check identifier "<your 18-character identifier>"
 ```
+
+## Reference
+
+[Offline check reference](REFERENCE.md) documents all 13 free modules, their deterministic check rules and official standard sources (verified 2026-12-26).
 
 ## License
 
