@@ -125,7 +125,7 @@ npx -y @aires2026/cross-border-rulebook-free rules
 npx -y @aires2026/cross-border-rulebook-free check date "<value>"
 ```
 
-MCP listing: https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free
+MCP listings: [mcprush MCP listing](https://mcprush.com/to/aiera/cross-border-rulebook-free-check-mcp); [Glama MCP listing](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free); [TensorBlock MCP listing](https://www.tensorblock.co/mcp/servers/github-airea2026-cross-border-rulebook-free-b9fdb18e)
 
 Free browser quick check: https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
 
