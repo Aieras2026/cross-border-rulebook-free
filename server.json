@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Aieras2026/cross-border-rulebook-free",
+  "name": "io.github.Airea2026/cross-border-rulebook-free",
   "title": "Cross-Border Master Data Preflight (Free Check)",
   "description": "Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio.",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@aires2026/cross-border-rulebook-free",
-      "version": "1.2.8",
+      "version": "1.2.9",
       "transport": {
         "type": "stdio"
       }
