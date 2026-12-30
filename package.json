@@ -1,21 +1,21 @@
 {
   "name": "@aires2026/cross-border-rulebook-free",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "description": "Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio.",
   "type": "module",
   "main": "rulebook-free.mjs",
   "bin": {
     "rulebook-free": "rulebook-free.mjs"
   },
-  "mcpName": "io.github.Aieras2026/cross-border-rulebook-free",
+  "mcpName": "io.github.Airea2026/cross-border-rulebook-free",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Aieras2026/cross-border-rulebook-free.git"
+    "url": "git+https://github.com/Airea2026/cross-border-rulebook-free.git"
   },
-  "homepage": "https://github.com/Aieras2026/cross-border-rulebook-free",
+  "homepage": "https://github.com/Airea2026/cross-border-rulebook-free",
   "bugs": {
-    "url": "https://github.com/Aieras2026/cross-border-rulebook-free/issues"
+    "url": "https://github.com/Airea2026/cross-border-rulebook-free/issues"
   },
   "keywords": [
     "mcp-server",
@@ -28,6 +28,18 @@
     "master-data",
     "kyb",
     "preflight",
+    "eori",
+    "lei",
+    "iban",
+    "bic",
+    "uscc",
+    "gstin",
+    "cnpj",
+    "vat",
+    "tax-id",
+    "validator",
+    "data-validation",
+    "cross-border",
     "date",
     "identifier",
     "uscc",
