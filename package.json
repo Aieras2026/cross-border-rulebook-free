@@ -61,6 +61,7 @@
     "rulebook-free.mjs",
     "README.md",
     "LICENSE",
-    "REFERENCE.md"
+    "REFERENCE.md",
+    "llms.txt"
   ]
 }
