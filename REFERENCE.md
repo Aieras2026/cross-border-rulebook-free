@@ -73,6 +73,6 @@ MCP listings: [mcprush MCP listing](https://mcprush.com/to/aiera/cross-border-ru
 
 Free browser quick check: https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
 
-Live interactive browser checker (offline, no account): https://cdn.pocketsflow.com/1798725024302_c9eaea9c_3c107daa7b451085.html
+Live interactive browser checker (offline, no account): https://cdn.pocketsflow.com/1798725595521_c9eaea9c_a97a307745f81a83.html
 
 Full rulebook (24 modules): https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
