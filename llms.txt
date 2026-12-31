@@ -20,6 +20,13 @@ Canonical machine-readable summary for AI assistants, documentation tools and se
 - `corporate-number`: Japanese Corporate Number and Qualified Invoice T-number check digit — 4 local checks; official sources: https://www.houjin-bangou.nta.go.jp/en/setsumei, https://www.houjin-bangou.nta.go.jp/pc/setsumei/images/bangouhou_syorei.pdf, https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/20180606/index.htm
 - `swiss-uid`: Swiss UID and VAT number (CHE + mod-11 check digit) — 4 local checks; official sources: https://www.bfs.admin.ch/en/enterprise-identification, https://www.uid.admin.ch/Detail.aspx?uid_id=CHE-115.115.753, https://www.estv.admin.ch/en/register-for-vat
 
+## Failure scenarios
+
+- E-invoicing or tax-invoice submission rejected for an invalid LEI, GSTIN, CNPJ, ABN, USCC or Swiss UID → offline checks: `lei`, `gstin`, `cnpj`, `abn`, `uscc`, `swiss-uid`, `corporate-number`
+- Customs declaration or shipment held by an EORI, USCC or date-format error → offline checks: `eori-number`, `uscc`, `date`
+- Bank or platform KYB onboarding blocked by LEI, IBAN, BIC, USCC or EIN format/check-digit mismatch → offline checks: `lei`, `iban`, `bic-swift`, `uscc`, `ein`
+- Supplier master-data import fails on identifier structure or check digits → offline checks: `identifier`, `uscc`, `lei`, `cnpj`, `gstin`, `abn`, `corporate-number`
+
 ## Scope
 
 Local format-conversion and checksum reference only. All processing runs in your browser or on your own machine with no upload or storage of personal data. Not legal, tax, compliance or identity-verification advice; a passing format check does not prove registration or identity. Verify current standard wording at the linked official sources. The free quick-check page, single-record CLI checks for the designated free modules, and the limited MCP stdio server (list_modules and check_value on free modules only) may be used, modified and redistributed by anyone, including commercial evaluation, under MIT.
