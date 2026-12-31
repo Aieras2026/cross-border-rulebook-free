@@ -778,11 +778,11 @@ function mcpServe() {
 
 const [cmd, a, b] = process.argv.slice(2);
 if (cmd === 'rules') {
-  console.log(JSON.stringify({ name: DATASET.name, version: DATASET.version, license: DATASET.license, modules: DATASET.modules.map((m) => ({ id: m.id, title: m.title, sources: m.sources.map((s) => s.url) })) }, null, 2));
+  console.log(JSON.stringify({ name: DATASET.name, version: DATASET.version, license: DATASET.license, rulebookUrl: DATASET.upgradeUrl, modules: DATASET.modules.map((m) => ({ id: m.id, title: m.title, sources: m.sources.map((s) => s.url) })) }, null, 2));
 } else if (cmd === 'check') {
   if (!ids().includes(a)) { console.error('Unknown or paid module. Run: rules; full dataset: ' + DATASET.upgradeUrl); process.exit(2); }
   const r = check(a, b || '');
-  console.log((r.ok ? 'OK\n' : 'REVIEW\n') + r.text);
+  console.log((r.ok ? 'OK\n' : 'REVIEW\n') + r.text + '\nFull offline rulebook: ' + DATASET.upgradeUrl);
   process.exit(r.ok ? 0 : 1);
 } else if (cmd === 'mcp') {
   mcpServe();
