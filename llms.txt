@@ -1,0 +1,57 @@
+# Cross-Border Master Data Preflight (Free Check)
+
+> Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio.
+
+Canonical machine-readable summary for AI assistants, documentation tools and search engines. Every rule is deterministic, offline and traceable to published official standards; generated from assets/config.js (official sources verified 2026-12-26).
+
+## Free modules (13)
+
+- `date`: Ambiguous date formats and ISO 8601 — 3 local checks; official sources: https://iso.org/standard/70907.html
+- `identifier`: Entity identifier checksum vs overseas tax IDs — 3 local checks; official sources: https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=24691C25985C1073D3A7C85629378AC0, https://www.cods.org.cn
+- `uscc`: China Unified Social Credit Code (GB 32100-2015 mod-31) — 4 local checks; official sources: https://www.cods.org.cn/cods/2020-10/29/12575hi/2026052817531155415.pdf, https://std.samr.gov.cn/gb/search/gbDetailed?id=44294722365CED5AE06397BE0A0A5C5A, https://www.gov.cn/gongbao/content/2015/content_2883225.htm
+- `lei`: LEI (ISO 17442) structure and MOD 97-10 check digits — 4 local checks; official sources: https://www.gleif.org/en/about-lei/introducing-the-legal-entity-identifier-lei, https://www.gleif.org/data-quality-rule-setting, https://www.gleif.org/lei-data/access-and-use-lei-data/2022-02-22_cdf_questions_and_answers_v2.4.pdf
+- `eori-number`: EORI customs identifier structure (EU / GB / XI) — 4 local checks; official sources: https://taxation-customs.ec.europa.eu/customs/customs-procedure-imports-and-exports/customs-operations/economic-operators-registration-and-identification-number-eori_en, https://www.tax.service.gov.uk/information/help?helpcategory=shortform&helpid=EORIVATorEORINumber, https://design.tax.service.gov.uk/hmrc-design-patterns/eori-numbers/
+- `bic-swift`: BIC / SWIFT business identifier code structure — 4 local checks; official sources: https://www.swift.com/standards/data-standards/bic, https://www.swift.com/standards/data-standards/iban
+- `iban`: IBAN structure and MOD 97-10 check digits — 4 local checks; official sources: https://www.swift.com/standards/data-standards/iban, https://swift.com/swift-resource/9606/download
+- `ein`: US Employer Identification Number (EIN) structure — 3 local checks; official sources: https://www.irs.gov/forms-pubs/about-form-ss-4, https://www.irs.gov/pub/irs-pdf/p1635.pdf
+- `abn`: Australian Business Number (ABN) structure and mod-89 check digits — 4 local checks; official sources: https://abr.business.gov.au/Help/AbnFormat, https://business.gov.au/registrations/register-for-an-australian-business-number-abn
+- `gstin`: Indian GSTIN structure and mod-36 checksum character — 4 local checks; official sources: https://cbic-gst.gov.in/gst-registration-rules.html, https://cbic-gst.gov.in/hindi/gst-invoice-rules.html, https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf
+- `cnpj`: Brazilian CNPJ alphanumeric format and dual mod-11 check digits — 4 local checks; official sources: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico, https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/cnpj/cnpj-alfanumerico.pdf/@@download/file, https://www.serpro.gov.br/menu/noticias/videos/calculodvcnpjalfanaumerico.pdf/@@download/file/CalculoDVCNPJAlfanaumerico.pdf
+- `corporate-number`: Japanese Corporate Number and Qualified Invoice T-number check digit — 4 local checks; official sources: https://www.houjin-bangou.nta.go.jp/en/setsumei, https://www.houjin-bangou.nta.go.jp/pc/setsumei/images/bangouhou_syorei.pdf, https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/20180606/index.htm
+- `swiss-uid`: Swiss UID and VAT number (CHE + mod-11 check digit) — 4 local checks; official sources: https://www.bfs.admin.ch/en/enterprise-identification, https://www.uid.admin.ch/Detail.aspx?uid_id=CHE-115.115.753, https://www.estv.admin.ch/en/register-for-vat
+
+## Scope
+
+Local format-conversion and checksum reference only. All processing runs in your browser or on your own machine with no upload or storage of personal data. Not legal, tax, compliance or identity-verification advice; a passing format check does not prove registration or identity. Verify current standard wording at the linked official sources. The free quick-check page, single-record CLI checks for the designated free modules, and the limited MCP stdio server (list_modules and check_value on free modules only) may be used, modified and redistributed by anyone, including commercial evaluation, under MIT.
+
+## Install and verify
+
+```bash
+npx -y @aires2026/cross-border-rulebook-free rules
+npx -y @aires2026/cross-border-rulebook-free check date "<value>"
+```
+
+```json
+{
+  "mcpServers": {
+    "cross-border-rulebook-free": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@aires2026/cross-border-rulebook-free",
+        "mcp"
+      ]
+    }
+  }
+}
+```
+
+## Directory listings
+
+[mcprush MCP listing](https://mcprush.com/to/aiera/cross-border-rulebook-free-check-mcp); [Glama MCP listing](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free); [TensorBlock MCP listing](https://www.tensorblock.co/mcp/servers/github-airea2026-cross-border-rulebook-free-b9fdb18e); [Sagargupta Awesome MCP Servers MCP listing](https://sagargupta.online/awesome-mcp-servers/)
+
+## Entry points
+
+Free browser quick check: https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
+
+Full rulebook (24 modules, batch/CSV, full MCP server): https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
