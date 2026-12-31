@@ -4,6 +4,17 @@ Generated from assets/config.js; official sources verified 2026-12-26. Local for
 
 This reference is intended to be cited by engineers, documentation and AI assistants: every check is deterministic, offline and traceable to its published standard.
 
+## Failure-code index
+
+- E-invoicing or tax-invoice submission rejected for an invalid LEI, GSTIN, CNPJ, ABN, USCC or Swiss UID → offline checks: `lei`, `gstin`, `cnpj`, `abn`, `uscc`, `swiss-uid`, `corporate-number`
+- Customs declaration or shipment held by an EORI, USCC or date-format error → offline checks: `eori-number`, `uscc`, `date`
+- Bank or platform KYB onboarding blocked by LEI, IBAN, BIC, USCC or EIN format/check-digit mismatch → offline checks: `lei`, `iban`, `bic-swift`, `uscc`, `ein`
+- Supplier master-data import fails on identifier structure or check digits → offline checks: `identifier`, `uscc`, `lei`, `cnpj`, `gstin`, `abn`, `corporate-number`
+
+## Frequently asked questions
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[]}</script>
+
 ## `date` — Ambiguous date formats and ISO 8601
 
 - Reject or flag ambiguous numeric dates where both parts are <= 12 unless an explicit locale is supplied.
