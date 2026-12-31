@@ -4,6 +4,7 @@ Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator
 
 [![Cross-Border Master Data Preflight (Free Check) MCP server on mcprush](https://mcprush.com/badge/aiera/cross-border-rulebook-free-check-mcp/card.svg?ref=badge)](https://mcprush.com/to/aiera/cross-border-rulebook-free-check-mcp?ref=badge)
 [![Cross-Border Master Data Preflight (Free Check) MCP server on Glama](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free/badges/score.svg)](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free)
+[![Indexed on TensorBlock MCP Index](https://www.tensorblock.co/v1/servers/github-airea2026-cross-border-rulebook-free-b9fdb18e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-airea2026-cross-border-rulebook-free-b9fdb18e)
 
 ## Why this exists
 
