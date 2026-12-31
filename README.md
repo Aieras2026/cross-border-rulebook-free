@@ -10,7 +10,11 @@ Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator
 
 Structured e-invoicing, customs and KYB onboarding reject records on a single mistyped or outdated identifier. This package catches structure and check-digit errors **before** submission, entirely offline. It is a technical preflight check, not legal, tax or registration advice.
 
-Free modules: date, identifier, uscc, lei, eori-number, bic-swift, iban, ein, abn, gstin, cnpj, corporate-number, swiss-uid. Single-record checks only; no dataset upload, no telemetry, no account.
+Free modules: date, identifier, uscc, lei, eori-number, bic-swift, iban, ein, abn, gstin, cnpj, corporate-number, swiss-uid. Single-record diagnostic checks only; no dataset upload, no telemetry, no account.
+
+## What the free check returns
+
+Each free check returns a diagnostic verdict only: `OK`, or `REVIEW` with the failure class (`LENGTH`, `STRUCTURE`, `PREFIX`, `CHECK_DIGIT`, `UNSUPPORTED`). It does not print the corrected value: the correct check character, the canonical form, the remaining modules, batch mode, the JSON dataset and the complete MCP server are part of the full rulebook.
 
 ## MCP client configuration
 
