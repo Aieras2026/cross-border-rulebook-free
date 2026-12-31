@@ -36,6 +36,9 @@ Local format-conversion and checksum reference only. All processing runs in your
 ```bash
 npx -y @aires2026/cross-border-rulebook-free rules
 npx -y @aires2026/cross-border-rulebook-free check date "<value>"
+# Direct from the MIT source (no npm login or 2FA required):
+npx -y github:Airea2026/cross-border-rulebook-free rules
+npx -y github:Airea2026/cross-border-rulebook-free check date "<value>"
 ```
 
 ```json
