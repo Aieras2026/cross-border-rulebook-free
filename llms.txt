@@ -65,6 +65,7 @@ npx -y @aires2026/cross-border-rulebook-free check date "<value>"
 - [Your numeric-only validator will reject 2026 Brazilian CNPJs: mod-11, mod-36 and mod-31 in one offline pass](https://dev.to/ai-era/your-numeric-only-validator-will-reject-2026-brazilian-cnpjs-mod-11-mod-36-and-mod-31-in-one-5944)
 - [3 rejected invoices, customs entries and KYB files: the exact field and error code behind each failure](https://dev.to/ai-era/i-traced-3-rejected-cross-border-records-to-format-errors-84-offline-checks-now-stop-them-before-56k)
 - [I changed one character in 11 cross-border identifier checks: 8 returned the expected digit, 3 accepted the typo](https://dev.to/ai-era/i-changed-one-character-in-11-cross-border-identifier-checks-8-returned-the-expected-digit-3-1dk6)
+- [I split 13 offline format checks into 2 failure modes: 8 catch typos, 0 prove the company exists](https://dev.to/ai-era/i-split-13-offline-format-checks-into-2-failure-modes-8-catch-typos-0-prove-the-company-exists-1ahd)
 
 ## Entry points
 
