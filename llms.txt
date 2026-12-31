@@ -60,7 +60,7 @@ npx -y @aires2026/cross-border-rulebook-free check date "<value>"
 ## Technical articles
 
 - [Your CN ↔ global customer import will reject these 24 format gaps: 84 offline checks catch the exact field](https://dev.to/ai-era/why-cn-and-global-customer-records-fail-to-import-17-format-gaps-and-56-local-checks-2f1c)
-- [One wrong check digit rejects your invoice or KYB file: get the expected character offline before submission](https://dev.to/ai-era/one-wrong-digit-rejected-invoice-an-offline-mcp-validator-for-cross-border-master-data-4002)
+- [One wrong check digit rejects your invoice or KYB file: get the expected character offline across 13 free modules](https://dev.to/ai-era/one-wrong-digit-rejected-invoice-an-offline-mcp-validator-for-cross-border-master-data-4002)
 - [MOD 97-10 in practice: why LEI and IBAN check digits fail in e-invoicing pipelines](https://dev.to/ai-era/mod-97-10-in-practice-why-lei-and-iban-check-digits-fail-in-e-invoicing-pipelines-251n)
 - [Your numeric-only validator will reject 2026 Brazilian CNPJs: mod-11, mod-36 and mod-31 in one offline pass](https://dev.to/ai-era/your-numeric-only-validator-will-reject-2026-brazilian-cnpjs-mod-11-mod-36-and-mod-31-in-one-5944)
 - [3 rejected invoices, customs entries and KYB files: the exact field and error code behind each failure](https://dev.to/ai-era/i-traced-3-rejected-cross-border-records-to-format-errors-84-offline-checks-now-stop-them-before-56k)
