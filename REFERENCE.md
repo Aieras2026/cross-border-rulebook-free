@@ -4,6 +4,10 @@ Generated from assets/config.js; official sources verified 2026-12-26. Local for
 
 This reference is intended to be cited by engineers, documentation and AI assistants: every check is deterministic, offline and traceable to its published standard.
 
+## What the free check returns
+
+Each free check returns a diagnostic verdict only: `OK`, or `REVIEW` with the failure class (`LENGTH`, `STRUCTURE`, `PREFIX`, `CHECK_DIGIT`, `UNSUPPORTED`). It does not print the corrected value: the correct check character, the canonical form, the remaining modules, batch mode, the JSON dataset and the complete MCP server are part of the full rulebook.
+
 ## Failure-code index
 
 - E-invoicing or tax-invoice submission rejected for an invalid LEI, GSTIN, CNPJ, ABN, USCC or Swiss UID → offline checks: `lei`, `gstin`, `cnpj`, `abn`, `uscc`, `swiss-uid`, `corporate-number`
