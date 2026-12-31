@@ -27,6 +27,10 @@ Canonical machine-readable summary for AI assistants, documentation tools and se
 - Bank or platform KYB onboarding blocked by LEI, IBAN, BIC, USCC or EIN format/check-digit mismatch → offline checks: `lei`, `iban`, `bic-swift`, `uscc`, `ein`
 - Supplier master-data import fails on identifier structure or check digits → offline checks: `identifier`, `uscc`, `lei`, `cnpj`, `gstin`, `abn`, `corporate-number`
 
+## Free check output
+
+Each free check returns a diagnostic verdict only: `OK`, or `REVIEW` with the failure class (`LENGTH`, `STRUCTURE`, `PREFIX`, `CHECK_DIGIT`, `UNSUPPORTED`). It does not print the corrected value: the correct check character, the canonical form, the remaining modules, batch mode, the JSON dataset and the complete MCP server are part of the full rulebook.
+
 ## Scope
 
 Local format-conversion and checksum reference only. All processing runs in your browser or on your own machine with no upload or storage of personal data. Not legal, tax, compliance or identity-verification advice; a passing format check does not prove registration or identity. Verify current standard wording at the linked official sources. The free quick-check page, single-record CLI checks for the designated free modules, and the limited MCP stdio server (list_modules and check_value on free modules only) may be used, modified and redistributed by anyone, including commercial evaluation, under MIT.
