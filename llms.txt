@@ -71,4 +71,6 @@ npx -y @aires2026/cross-border-rulebook-free check date "<value>"
 
 Free browser quick check: https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
 
+Live interactive browser checker (offline, no account): https://cdn.pocketsflow.com/1798722831008_c9eaea9c_7b30f3d85543cfb9.html
+
 Full rulebook (24 modules, batch/CSV, full MCP server): https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
