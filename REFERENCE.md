@@ -13,7 +13,31 @@ This reference is intended to be cited by engineers, documentation and AI assist
 
 ## Frequently asked questions
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[]}</script>
+### What is the Cross-Border Rulebook?
+
+A structured, machine-readable dataset of documented format gaps between mainland China and global systems, plus a zero-dependency offline CLI with an MCP stdio interface. Every rule cites its underlying public standard.
+
+### Does any data leave my machine?
+
+No. The HTML checker, Node CLI and MCP server run entirely locally. There is no account, telemetry, upload or external network call during validation.
+
+### What does the GB 32100-2015 check prove?
+
+Only that an 18-character Unified Social Credit Identifier matches the published length, charset and mod-31 check digit. It does not prove company registration, tax status or identity.
+
+### How are updates and refunds handled?
+
+Each rule records its official source and verification date. If a cited standard is superseded, a corrected dataset version is delivered to paid licensees within 30 days or the platform refund policy applies.
+
+### What does this actually do for me?
+
+It catches structural and check-digit errors in China ↔ global customer, supplier and entity records locally before an import, e-invoicing, KYB or regulatory submission is rejected. It proves format consistency against published standards only; it does not prove registration, identity, tax or legal status.
+
+### How is this different from reading the official documents directly?
+
+The authoritative wording is spread across separate Chinese and global standards portals. This rulebook turns those published rules into {checkCount} deterministic offline checks, a machine-readable JSON dataset, a batch CLI and an MCP stdio server, while linking every rule back to the original official source for your own verification. It is a local preflight aid, not a substitute for the official documents.
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Cross-Border Rulebook?","acceptedAnswer":{"@type":"Answer","text":"A structured, machine-readable dataset of documented format gaps between mainland China and global systems, plus a zero-dependency offline CLI with an MCP stdio interface. Every rule cites its underlying public standard."}},{"@type":"Question","name":"Does any data leave my machine?","acceptedAnswer":{"@type":"Answer","text":"No. The HTML checker, Node CLI and MCP server run entirely locally. There is no account, telemetry, upload or external network call during validation."}},{"@type":"Question","name":"What does the GB 32100-2015 check prove?","acceptedAnswer":{"@type":"Answer","text":"Only that an 18-character Unified Social Credit Identifier matches the published length, charset and mod-31 check digit. It does not prove company registration, tax status or identity."}},{"@type":"Question","name":"How are updates and refunds handled?","acceptedAnswer":{"@type":"Answer","text":"Each rule records its official source and verification date. If a cited standard is superseded, a corrected dataset version is delivered to paid licensees within 30 days or the platform refund policy applies."}},{"@type":"Question","name":"What does this actually do for me?","acceptedAnswer":{"@type":"Answer","text":"It catches structural and check-digit errors in China ↔ global customer, supplier and entity records locally before an import, e-invoicing, KYB or regulatory submission is rejected. It proves format consistency against published standards only; it does not prove registration, identity, tax or legal status."}},{"@type":"Question","name":"How is this different from reading the official documents directly?","acceptedAnswer":{"@type":"Answer","text":"The authoritative wording is spread across separate Chinese and global standards portals. This rulebook turns those published rules into {checkCount} deterministic offline checks, a machine-readable JSON dataset, a batch CLI and an MCP stdio server, while linking every rule back to the original official source for your own verification. It is a local preflight aid, not a substitute for the official documents."}}]}</script>
 
 ## `date` — Ambiguous date formats and ISO 8601
 
