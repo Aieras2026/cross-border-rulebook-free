@@ -34,6 +34,9 @@ Free modules: date, identifier, uscc, lei, eori-number, bic-swift, iban, ein, ab
 ```bash
 npx -y @aires2026/cross-border-rulebook-free rules
 npx -y @aires2026/cross-border-rulebook-free check identifier "<your 18-character identifier>"
+# Direct from the MIT source (no npm login or 2FA required):
+npx -y github:Airea2026/cross-border-rulebook-free rules
+npx -y github:Airea2026/cross-border-rulebook-free check identifier "<your 18-character identifier>"
 ```
 
 ## Reference
