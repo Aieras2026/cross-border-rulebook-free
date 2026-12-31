@@ -123,6 +123,9 @@ Official sources: [Swiss Federal Statistical Office (BFS): Unique Enterprise Ide
 ```bash
 npx -y @aires2026/cross-border-rulebook-free rules
 npx -y @aires2026/cross-border-rulebook-free check date "<value>"
+# Direct from the MIT source (no npm login or 2FA required):
+npx -y github:Airea2026/cross-border-rulebook-free rules
+npx -y github:Airea2026/cross-border-rulebook-free check date "<value>"
 ```
 
 MCP listings: [mcprush MCP listing](https://mcprush.com/to/aiera/cross-border-rulebook-free-check-mcp); [Glama MCP listing](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free); [TensorBlock MCP listing](https://www.tensorblock.co/mcp/servers/github-airea2026-cross-border-rulebook-free-b9fdb18e); [Sagargupta Awesome MCP Servers MCP listing](https://sagargupta.online/awesome-mcp-servers/); [Buttercannfly Awesome MCP Servers MCP listing](https://buttercannfly.github.io/awesome/mcp-servers/#cross-border-master-data-preflight-free-check)
