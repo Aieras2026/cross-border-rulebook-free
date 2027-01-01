@@ -75,6 +75,7 @@ npx -y github:Airea2026/cross-border-rulebook-free check date "<value>"
 - [I split 13 offline format checks into 2 failure modes: 8 catch typos, 0 prove the company exists](https://dev.to/ai-era/i-split-13-offline-format-checks-into-2-failure-modes-8-catch-typos-0-prove-the-company-exists-1ahd)
 - [I ran 11 official cross-border identifier examples offline, then changed one character: 9 were caught, 2 passed](https://dev.to/ai-era/i-ran-11-official-cross-border-identifier-examples-offline-then-changed-one-character-9-were-2p4m)
 - [I wrapped 12 valid cross-border values in spreadsheet quotes: 12 failed, in 3 different ways](https://dev.to/ai-era/i-wrapped-12-valid-cross-border-values-in-spreadsheet-quotes-12-failed-in-3-different-ways-i6b)
+- [I pasted 12 official cross-border IDs 4 ways: full-width and zero-width text failed 24/24, BOM and NBSP failed 0/24](https://dev.to/ai-era/i-pasted-12-official-cross-border-ids-4-ways-full-width-and-zero-width-text-failed-2424-bom-and-d1n)
 
 ## Entry points
 
