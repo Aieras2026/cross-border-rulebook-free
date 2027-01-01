@@ -47,6 +47,8 @@ npx -y github:Airea2026/cross-border-rulebook-free check identifier "<your 18-ch
 
 [Offline check reference](REFERENCE.md) lists the 13 free modules and their diagnostic output (verified 2026-12-26). Rule text, corrected values and official source links are in the full rulebook.
 
+Field reference (why identifiers get rejected, failure classes, public standards): https://airea2026.github.io/cross-border-reference/
+
 Directory listings: [mcprush MCP listing](https://mcprush.com/to/aiera/cross-border-rulebook-free-check-mcp); [Glama MCP listing](https://glama.ai/mcp/servers/Airea2026/cross-border-rulebook-free); [TensorBlock MCP listing](https://www.tensorblock.co/mcp/servers/github-airea2026-cross-border-rulebook-free-b9fdb18e); [Sagargupta Awesome MCP Servers MCP listing](https://sagargupta.online/awesome-mcp-servers/); [Buttercannfly Awesome MCP Servers MCP listing](https://buttercannfly.github.io/awesome/mcp-servers/#cross-border-master-data-preflight-free-check)
 
 ## License
