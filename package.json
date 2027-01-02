@@ -1,6 +1,6 @@
 {
   "name": "@aires2026/cross-border-rulebook-free",
-  "version": "1.2.10",
+  "version": "1.3.0",
   "description": "Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio.",
   "type": "module",
   "main": "rulebook-free.mjs",
@@ -42,15 +42,10 @@
     "cross-border",
     "date",
     "identifier",
-    "uscc",
-    "lei",
     "eori-number",
     "bic-swift",
-    "iban",
     "ein",
     "abn",
-    "gstin",
-    "cnpj",
     "corporate-number",
     "swiss-uid"
   ],
