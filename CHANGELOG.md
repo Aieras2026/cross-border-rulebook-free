@@ -4,7 +4,7 @@ Generated from `data/changelog.json` (single source of truth); do not edit by ha
 
 ## 1.3.0 (2027-01-02)
 
-Commercial-readiness pass: honest correction boundaries, single SemVer, reachable defect channel, verified free-module sources, reproducible batch/CI value proof, and release gates.
+Commercial-readiness pass: honest correction boundaries, single SemVer, reachable defect channel, verified free-module sources, reproducible batch/CI value proof, bounded one-time delivery guarantee, dev.to canonical policy, and A1-A8 release gates cleared.
 
 ### Added
 
@@ -64,11 +64,13 @@ Commercial-readiness pass: honest correction boundaries, single SemVer, reachabl
 - `NODE_OPTIONS="" node ops/release-gate.mjs` → A1-A8 PASS (A7 bounded one-time delivery guarantee; A8 dev.to canonical with Hashnode read-only mirror); verdict CLEARED_FOR_USER_CONFIRMATION
 - `NODE_OPTIONS="" node ops/value-benchmark.mjs` → 132 free/paid verdict comparisons, 0 divergences; 1000-row paid batch CSV in 77-82 ms, exit 0, 666/1000 flagged REVIEW
 - `NODE_OPTIONS="" node ops/watch-sources.mjs` → 49 sources; 46 reachable on last run, 3 explicitly classified unverifiable (ISO 8601-1:2019 WAF 403; GB 32100-2015 empty body; ITU-T E.164 WAF interstitial); dynamic-source changes not confirmed twice, baselines retained
-- `NODE_OPTIONS="" node ops/devto.mjs publish-queued` → {"action":"publish_frozen","status":"polishing"}
+- `NODE_OPTIONS="" node ops/devto.mjs publish-queued` → {"action":"publish_frozen","status":"polishing"} (polishing phase only; gate cleared and unfrozen 2027-01-02 08:44 +08)
+- `NODE_OPTIONS="" node ops/pocketsflow.mjs publish-line crossFormat` → cross-border-data-format-kit ($29) published=true; cross-border-format-quick-check ($0) published=true; price and SKU list unchanged
+- `NODE_OPTIONS="" GH_USER=Aieras2026 node ops/publish-free-mcp.mjs --verify-only` → ok=true; npm_readback @aires2026/cross-border-rulebook-free@1.3.0 mcpName=io.github.Airea2026/cross-border-rulebook-free; registry_readback status=200; OIDC workflow run 53225579558 success
 
 - Limitation: The Hashnode free web editor cannot edit an already-published post; dev.to is the sole correctable canonical surface and the 7 Hashnode posts are read-only distribution mirrors. Non-contradictory detail improvements may lag on the mirror; Hashnode Pro ($5/month) was not purchased under the zero-cash constraint.
 - Limitation: Three official sources cannot be auto-fingerprinted (ISO 8601-1:2019 HTTP 403, GB 32100-2015 empty body, ITU-T E.164 WAF interstitial); they are explicitly classified and excluded from automatic change baselines.
 - Limitation: Commercial structure is a one-time $29 purchase with a bounded 30-day delivery guarantee and a pinned release; there is no subscription, team/CI seat tier or repurchase path. Annual freshness subscription and team/CI licensing remain future business decisions requiring explicit user approval and are not offered in this release.
 - Limitation: No human support desk; defect reports are triaged in the autonomous inspection cycle with no 3-hour response guarantee.
-- Limitation: npm and official MCP Registry 1.3.0 promotion follows the product-maturity gate; until promotion completes, the registries may still serve 1.2.10.
+- Limitation: npm Trusted Publishing (OIDC) is not configured on npmjs.com for this package; 1.3.0 was published with the existing authorised npm identity, while the official MCP Registry uses GitHub Actions OIDC (run 53225579558).
 - Limitation: Format validation does not prove company registration, entity existence, identity, tax status or official approval; no legal, tax, compliance or identity-verification advice.
