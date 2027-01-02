@@ -118,7 +118,7 @@ MIT. The free quick-check page, single-record CLI checks for the designated free
 
 Free browser quick check: https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
 
-Live interactive browser checker (offline, no account): https://cdn.pocketsflow.com/1798725595521_c9eaea9c_a97a307745f81a83.html
+Live interactive browser checker (offline, no account): https://cdn.pocketsflow.com/1798850140896_c9eaea9c_b827d8cf261f0126.html
 
 Full rulebook (24 modules, batch/CSV, full MCP server): https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=npm&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12
 
